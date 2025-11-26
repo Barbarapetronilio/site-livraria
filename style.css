@@ -1,0 +1,230 @@
+/* style.css - Tema A Casa das Páginas (Terracota - Refinado) */
+
+/* Variáveis de Cor */
+:root {
+    --marrom-escuro: #6b4f44;   /* Marrom/Azul escuro (Fundo Header, Texto Principal) */
+    --terracota: #E07A5F;       /* Bege/mostarda claro  (Destaques, Títulos de Seção, Botões) */
+    --bege-claro: #E07A5F;      /* Bege/mostarda claro (Links de navegação, bordas suaves) */
+    --creme-fundo: #FBF8F1;     /* Creme muito claro (Fundo principal da página) */
+    --creme-card: #FFFCF7;      /* Creme quase branco (Fundo de cards/seções) */
+    --borda-suave: #D9C3B0;     /* Um tom de bege para bordas e linhas mais delicadas */
+}
+
+/* 1. Reset Básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', serif; /* Fonte clássica de livro */
+    line-height: 1.6;
+    background-color: var(--creme-fundo); /* Fundo creme/papel da página */
+    color: var(--marrom-escuro); /* Texto principal em marrom escuro */
+}
+
+/* 2. Estrutura Semântica (Layout) */
+header {
+    background: var(--marrom-escuro); /* Fundo do cabeçalho em marrom escuro */
+    color: var(--creme-card); /* Texto do cabeçalho em creme */
+    padding: 1.5em 0;
+    border-bottom: 5px solid var(--terracota); /* Linha de destaque em terracota */
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Times New Roman', serif;
+    font-size: 2.2em;
+    margin-bottom: 0.5em;
+    color: var(--creme-card); /* Título principal do header em creme */
+}
+
+header nav a {
+    color: var(--bege-claro); /* Links de navegação em bege claro */
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: var(--terracota); /* Hover nos links em terracota */
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 { /* Títulos fora das seções (ex: "Todos os Livros" no produtos.php) */
+    color: var(--marrom-escuro); /* Títulos secundários em marrom escuro */
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    font-size: 1.8em;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 40px;
+    border-top: 1px solid var(--borda-suave); /* Linha do rodapé mais suave */
+    color: var(--marrom-escuro);
+}
+
+/* Estilo para seções (cards na Home e outros) */
+section {
+    background-color: var(--creme-card); /* Fundo dos cards/seções em creme quase branco */
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Sombra suave */
+    border: 1px solid var(--borda-suave); /* Borda suave */
+}
+
+section h2 { /* Títulos H2 dentro das seções */
+    color: var(--terracota); /* Títulos de seção em terracota */
+    margin-bottom: 1em;
+    font-size: 1.8em;
+    border-bottom: 2px solid var(--borda-suave); /* Linha de separação mais suave */
+    padding-bottom: 0.5em;
+}
+
+section ul {
+    list-style: none; /* Remove bolinhas da lista */
+    padding: 0;
+}
+
+section ul li {
+    background-color: #f7f3e8; /* Item de lista com fundo leve bege */
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-left: 4px solid var(--terracota); /* Destaque lateral em terracota */
+    border-radius: 4px;
+}
+
+section p a {
+    color: var(--terracota); /* Links dentro das seções em terracota */
+    text-decoration: none;
+    font-weight: bold;
+}
+section p a:hover {
+    text-decoration: underline;
+}
+
+
+/* 3. Estilização de Formulários e Botões */
+form {
+    background: var(--creme-card); /* Fundo do formulário em creme quase branco */
+    padding: 30px;
+    border: 1px solid var(--borda-suave); /* Borda suave */
+    border-radius: 5px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borda-suave); /* Bordas dos inputs mais suaves */
+    border-radius: 4px;
+    background-color: var(--creme-fundo); /* Fundo dos inputs em creme claro */
+    color: var(--marrom-escuro);
+}
+
+button[type="submit"] {
+    background: var(--terracota); /* Botão em Terracota */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #c75e46; /* Terracota um pouco mais escuro no hover */
+}
+
+/* 4. Estilização de Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--creme-card); /* Fundo da tabela em creme quase branco */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid var(--borda-suave); /* Bordas da tabela mais suaves */
+    text-align: left;
+}
+
+table th {
+    background-color: var(--terracota); /* Cabeçalho da tabela em Terracota */
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f7f3e8; /* Linhas pares em tom de bege suave */
+}
+
+table a { /* Links de Editar/Excluir na tabela admin */
+    color: var(--marrom-escuro); /* Links de tabela em marrom escuro */
+    margin-right: 10px;
+    text-decoration: none;
+}
+table a:hover {
+    color: var(--terracota);
+    text-decoration: underline;
+}
+
+/* 5. Estilos de Feedback Dinâmico */
+.mensagem {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 1px solid transparent;
+}
+
+.sucesso {
+    background-color: #d8ead8; /* Verde muito claro para sucesso */
+    color: #38761d;
+    border-color: #93c47d;
+}
+
+.alerta {
+    background-color: #fcf6ed; /* Bege suave para alerta */
+    color: var(--terracota);
+    border-color: var(--borda-suave);
+}
+
+.erro {
+    background-color: #f4d9d9; /* Vermelho claro para erro */
+    color: #cc0000;
+    border-color: #dd7e6b;
+}
+
+/* 6. Responsividade */
+@media screen and (max-width: 600px) {
+    header nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .tabela-responsiva {
+        overflow-x: auto;
+    }
+    main {
+        padding: 0 10px;
+    }
+}
